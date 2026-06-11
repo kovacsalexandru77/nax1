@@ -1,0 +1,8 @@
+{
+    "name": "NapiFilm Plugin Repository",
+    "description": "Magyar filmek és sorozatok - napifilm.hu",
+    "manifestVersion": 1,
+    "pluginLists": [
+      "https://raw.githubusercontent.com/kovacsalexandru77/nax/builds/plugins.json"
+    ]
+}
